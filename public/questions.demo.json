@@ -1,0 +1,58 @@
+{
+  "demo": true,
+  "total": 4,
+  "questions": [
+    {
+      "id": "demo-1",
+      "exam": "PL-400 · Demo",
+      "topic": 1,
+      "number": 1,
+      "type": "SCELTA MULTIPLA",
+      "prompt": "Un’app interna deve rispettare questi requisiti: • Salvare i dati in tabelle correlate. • Applicare autorizzazioni per ruolo. Quale servizio puoi usare?",
+      "options": [{"key":"A","text":"Microsoft Dataverse"},{"key":"B","text":"Un file di testo locale"}],
+      "answer": "A",
+      "discussionItems": [],
+      "questionImages": [],
+      "answerImages": []
+    },
+    {
+      "id": "demo-2",
+      "exam": "PL-400 · Demo",
+      "topic": 2,
+      "number": 1,
+      "type": "SCELTA MULTIPLA",
+      "prompt": "Vuoi inviare una notifica ogni volta che viene creata una riga Dataverse. Che tipo di flusso cloud puoi usare?",
+      "options": [{"key":"A","text":"Un flusso automatizzato"},{"key":"B","text":"Un flusso avviato soltanto a mano"}],
+      "answer": "A",
+      "discussionItems": [],
+      "questionImages": [],
+      "answerImages": []
+    },
+    {
+      "id": "pl-300-demo-1",
+      "exam": "PL-300 · Demo",
+      "topic": 1,
+      "number": 1,
+      "type": "SCELTA MULTIPLA",
+      "prompt": "In Power Query vuoi eliminare le righe duplicate in base a una colonna ID. Quale trasformazione usi?",
+      "options": [{"key":"A","text":"Rimuovi duplicati dopo aver selezionato la colonna ID"},{"key":"B","text":"Sostituisci valori nella colonna ID"}],
+      "answer": "A",
+      "discussionItems": [],
+      "questionImages": [],
+      "answerImages": []
+    },
+    {
+      "id": "pl-300-demo-2",
+      "exam": "PL-300 · Demo",
+      "topic": 2,
+      "number": 1,
+      "type": "SCELTA MULTIPLA",
+      "prompt": "In Power BI vuoi calcolare il totale delle vendite rispettando i filtri del report. Cosa crei?",
+      "options": [{"key":"A","text":"Una misura DAX"},{"key":"B","text":"Una colonna calcolata con il nome del cliente"}],
+      "answer": "A",
+      "discussionItems": [],
+      "questionImages": [],
+      "answerImages": []
+    }
+  ]
+}
